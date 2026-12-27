@@ -1,14 +1,20 @@
-# NO AIR · Hadley Rille
+[![NO AIR — Hadley Rille. An astronaut looks across the Moon.](cover.jpg)](https://max7.dev/games/no-air)
 
-**[Play in desktop Chrome](https://max7.dev/no-air/)** · [Watch the flight](https://max7.dev/games/no-air) · [Camera comparison skill](skills/same-camera-review/SKILL.md)
+**[Play NO AIR in desktop Chrome](https://max7.dev/no-air/)** · [Watch the flight](https://max7.dev/games/no-air) · [Camera comparison skill](skills/same-camera-review/SKILL.md)
 
 Press **F** to launch the drone. Fly across the canyon, then turn around and find yourself.
 
-## The brief
+## The prompt
 
-*Selected directions, translated from Turkish.*
+*Condensed from the game brief and the creator’s directions, translated from Turkish.*
 
-> Make it a Moon exploration game with just one twist. You can walk, fly and wander, or you can explore with a drone. Make the sound, music and atmosphere feel tense and real. Give the player something genuinely worth discovering in the end. I want finding it to make them happy.
+> Build a first-person game at Hadley Rille, where Apollo 15 landed. Start me on foot. Use lunar survey data for the terrain. When a concept image disagrees with the real place, keep the real place.
+>
+> There’s no air. Give me one hard sun, black shadows and no haze. Let me hear my breathing, the radio and the impacts that travel through the suit. Make a jump take long enough that I can look down and see my shadow pull away.
+>
+> Let me send a small cold-gas drone over the rim. Make me brake with thrust. When I turn around, I want to see the astronaut I left behind. Cut the video feed behind a ridge. Let me walk higher to get it back.
+>
+> Leave something worth finding at the far end. Replay the same jump and flight at normal speed. Check that the body keeps moving and the signal returns where it should.
 
 ## From reference to game
 

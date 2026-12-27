@@ -1,6 +1,6 @@
 # NO AIR · Hadley Rille
 
-**[Play in desktop Chrome](https://max7.dev/no-air/)** · [Watch the flight](https://max7.dev/games/no-air) · [Try the camera skill](skills/same-camera-review/SKILL.md)
+**[Play in desktop Chrome](https://max7.dev/no-air/)** · [Watch the flight](https://max7.dev/games/no-air) · [Camera comparison skill](skills/same-camera-review/SKILL.md)
 
 Press **F** to launch the drone. Fly across the canyon, then turn around and find yourself.
 
@@ -12,7 +12,7 @@ Press **F** to launch the drone. Fly across the canyon, then turn around and fin
 
 ## From reference to game
 
-| Visual reference | In-game frame |
+| OpenAI ImageGen concept | In-game frame |
 | --- | --- |
 | ![A lander shadow enters the cockpit window](references/descent.jpg) | ![The lander shadow fills the window just before touchdown](frames/descent.jpg) |
 | ![Looking down the ladder through the visor](references/footprints.jpg) | ![Boot prints between the astronaut’s gloves](frames/footprints.jpg) |
